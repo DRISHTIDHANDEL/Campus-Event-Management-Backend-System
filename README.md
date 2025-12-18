@@ -12,9 +12,9 @@ A simple backend API build using Node.js,Express.js,MySQL to manage campus event
 6) API tested using POSTMAN
 
  TECH Stack:-
-Backend: Node.js , Express.js
-Database: MySQL
-Tools: Postman, VS Code
-Concepts: REST APIs, HTTP methods, JSON
+1) Backend: Node.js , Express.js
+2) Database: MySQL
+3) Tools: Postman, VS Code
+4) Concepts: REST APIs, HTTP methods, JSON
 
  
